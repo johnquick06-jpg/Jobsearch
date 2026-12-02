@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T04:26:04+00:00",
- "count": 75,
+ "updated": "2026-12-02T12:14:22+00:00",
+ "count": 77,
  "jobs": [
   {
    "score": 88,
@@ -29,7 +29,7 @@
     "asana",
     "community"
    ],
-   "posted": "2026-11-30T14:39:30-05:00"
+   "posted": "2026-12-01T02:37:54-05:00"
   },
   {
    "score": 78,
@@ -196,7 +196,7 @@
     "figma",
     "community"
    ],
-   "posted": "2026-11-30T14:41:52-05:00"
+   "posted": "2026-12-01T02:40:16-05:00"
   },
   {
    "score": 72,
@@ -228,6 +228,35 @@
     "mobile"
    ],
    "posted": "2026-10-30T09:44:47-04:00"
+  },
+  {
+   "score": 71,
+   "fit": 43,
+   "title": "Director of Product, Gameplay",
+   "company": "scopely",
+   "location": "US - Culver City, California, United States; US - United States",
+   "mode": "Hybrid",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$186k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5493747008?gh_jid=5493747008",
+   "source": "Greenhouse",
+   "matched": [
+    "creative",
+    "launch",
+    "milestone",
+    "production",
+    "publishing",
+    "roadmap",
+    "stakeholder",
+    "video"
+   ],
+   "gaps": [
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-01T14:48:46-05:00"
   },
   {
    "score": 70,
@@ -393,7 +422,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:37:22-05:00"
+   "posted": "2026-12-01T02:35:55-05:00"
   },
   {
    "score": 69,
@@ -524,7 +553,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:39:32-05:00"
+   "posted": "2026-12-01T02:37:56-05:00"
   },
   {
    "score": 68,
@@ -549,7 +578,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:48:16-05:00"
+   "posted": "2026-12-01T02:46:20-05:00"
   },
   {
    "score": 68,
@@ -608,7 +637,7 @@
     "console",
     "mobile"
    ],
-   "posted": "2026-11-18T13:50:36-05:00"
+   "posted": "2026-12-01T10:50:24-05:00"
   },
   {
    "score": 68,
@@ -660,30 +689,6 @@
     "community"
    ],
    "posted": "2026-09-18T17:53:43-04:00"
-  },
-  {
-   "score": 67,
-   "fit": 34,
-   "title": "Director of User Experience (UX) Research",
-   "company": "discord",
-   "location": "Remote (U.S.)",
-   "mode": "Remote",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$320k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8871293002",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "risk",
-    "roadmap",
-    "video"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-11-30T19:00:08-05:00"
   },
   {
    "score": 67,
@@ -785,7 +790,7 @@
     "community",
     "mobile"
    ],
-   "posted": "2026-11-30T14:40:09-05:00"
+   "posted": "2026-12-01T02:38:36-05:00"
   },
   {
    "score": 66,
@@ -808,7 +813,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:44:03-05:00"
+   "posted": "2026-12-01T02:42:29-05:00"
   },
   {
    "score": 66,
@@ -1065,7 +1070,7 @@
     "console",
     "mobile"
    ],
-   "posted": "2026-11-30T14:46:16-05:00"
+   "posted": "2026-12-01T02:44:27-05:00"
   },
   {
    "score": 59,
@@ -1091,7 +1096,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:35:49-05:00"
+   "posted": "2026-12-01T02:34:30-05:00"
   },
   {
    "score": 59,
@@ -1118,7 +1123,7 @@
     "sql",
     "community"
    ],
-   "posted": "2026-11-30T18:10:07-05:00"
+   "posted": "2026-12-01T02:32:35-05:00"
   },
   {
    "score": 58,
@@ -1143,7 +1148,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:35:23-05:00"
+   "posted": "2026-12-01T02:34:05-05:00"
   },
   {
    "score": 58,
@@ -1168,7 +1173,33 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:39:13-05:00"
+   "posted": "2026-12-01T02:37:37-05:00"
+  },
+  {
+   "score": 57,
+   "fit": 34,
+   "title": "Product Support Manager, Game Safety",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$145k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8411872?gh_jid=8411872",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "cross-functional",
+    "launch",
+    "risk"
+   ],
+   "gaps": [
+    "sql",
+    "community",
+    "console"
+   ],
+   "posted": "2026-12-01T11:22:51-05:00"
   },
   {
    "score": 57,
@@ -1480,7 +1511,7 @@
     "sql",
     "community"
    ],
-   "posted": "2026-11-30T14:36:16-05:00"
+   "posted": "2026-12-01T02:34:53-05:00"
   },
   {
    "score": 55,
@@ -1504,7 +1535,7 @@
     "social media",
     "community"
    ],
-   "posted": "2026-11-30T14:47:07-05:00"
+   "posted": "2026-12-01T02:45:15-05:00"
   },
   {
    "score": 55,
@@ -1526,7 +1557,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:40:19-05:00"
+   "posted": "2026-12-01T02:38:43-05:00"
   },
   {
    "score": 55,
@@ -1548,7 +1579,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:46:09-05:00"
+   "posted": "2026-12-01T02:44:20-05:00"
   },
   {
    "score": 54,
@@ -1626,7 +1657,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:36:34-05:00"
+   "posted": "2026-12-01T02:35:10-05:00"
   },
   {
    "score": 54,
@@ -1651,7 +1682,7 @@
     "sql",
     "community"
    ],
-   "posted": "2026-11-30T14:36:52-05:00"
+   "posted": "2026-12-01T02:35:28-05:00"
   },
   {
    "score": 53,
@@ -1702,7 +1733,7 @@
     "sql",
     "community"
    ],
-   "posted": "2026-11-30T18:09:35-05:00"
+   "posted": "2026-12-01T02:32:54-05:00"
   },
   {
    "score": 53,
@@ -1722,7 +1753,7 @@
     "crm",
     "community"
    ],
-   "posted": "2026-11-30T14:35:28-05:00"
+   "posted": "2026-12-01T02:34:10-05:00"
   },
   {
    "score": 53,
@@ -1747,7 +1778,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:41:49-05:00"
+   "posted": "2026-12-01T02:40:13-05:00"
   },
   {
    "score": 53,
@@ -1772,7 +1803,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T14:40:44-05:00"
+   "posted": "2026-12-01T02:39:08-05:00"
   },
   {
    "score": 52,
@@ -1823,6 +1854,27 @@
     "cpi"
    ],
    "posted": "2026-11-23T22:48:24-05:00"
+  },
+  {
+   "score": 49,
+   "fit": 32,
+   "title": "Environment Concept Art Lead - League of Legends",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8406822?gh_jid=8406822",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "creative",
+    "production"
+   ],
+   "gaps": [],
+   "posted": "2026-12-01T17:49:32-05:00"
   },
   {
    "score": 49,
