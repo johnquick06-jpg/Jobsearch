@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T12:14:22+00:00",
- "count": 77,
+ "updated": "2026-12-03T16:18:36+00:00",
+ "count": 81,
  "jobs": [
   {
    "score": 88,
@@ -142,6 +142,34 @@
     "community"
    ],
    "posted": "2026-09-25T17:25:28-04:00"
+  },
+  {
+   "score": 72,
+   "fit": 79,
+   "title": "Marketing Creative Director III",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8400949?gh_jid=8400949",
+   "source": "Greenhouse",
+   "matched": [
+    "airtable",
+    "campaign",
+    "content",
+    "creative",
+    "marketing",
+    "production",
+    "publishing",
+    "stakeholder"
+   ],
+   "gaps": [
+    "console"
+   ],
+   "posted": "2026-12-02T14:23:01-05:00"
   },
   {
    "score": 72,
@@ -397,6 +425,31 @@
    ],
    "gaps": [],
    "posted": "2026-11-23T22:48:24-05:00"
+  },
+  {
+   "score": 69,
+   "fit": 72,
+   "title": "Director, Marketing Creative Direction - Unpublished R&D Product",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8244016?gh_jid=8244016",
+   "source": "Greenhouse",
+   "matched": [
+    "creative",
+    "launch",
+    "marketing",
+    "production",
+    "publishing",
+    "trailer",
+    "video"
+   ],
+   "gaps": [],
+   "posted": "2026-12-02T16:20:31-05:00"
   },
   {
    "score": 69,
@@ -763,7 +816,7 @@
     "console",
     "mobile"
    ],
-   "posted": "2026-11-17T12:32:08-05:00"
+   "posted": "2026-12-02T14:01:13-05:00"
   },
   {
    "score": 66,
@@ -939,7 +992,7 @@
     "roadmap"
    ],
    "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-02T19:16:41-05:00"
   },
   {
    "score": 61,
@@ -1176,6 +1229,62 @@
    "posted": "2026-12-01T02:37:37-05:00"
   },
   {
+   "score": 58,
+   "fit": 36,
+   "title": "Senior Manager, GTM Strategy & Operations",
+   "company": "twitch",
+   "location": "Irvine, CA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$118k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/twitch/jobs/8969114002",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "creative",
+    "cross-functional",
+    "marketing",
+    "stakeholder"
+   ],
+   "gaps": [
+    "sql",
+    "community"
+   ],
+   "posted": "2026-12-02T12:26:10-05:00"
+  },
+  {
+   "score": 57,
+   "fit": 49,
+   "title": "Senior Live Events Merchandise Manager",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8415169?gh_jid=8415169",
+   "source": "Greenhouse",
+   "matched": [
+    "campaign",
+    "content",
+    "creative",
+    "cross-functional",
+    "launch",
+    "marketing",
+    "milestone",
+    "production"
+   ],
+   "gaps": [
+    "budget",
+    "community",
+    "pr"
+   ],
+   "posted": "2026-12-02T14:23:07-05:00"
+  },
+  {
    "score": 57,
    "fit": 34,
    "title": "Product Support Manager, Game Safety",
@@ -1225,32 +1334,6 @@
     "mobile"
    ],
    "posted": "2026-11-07T03:47:16-05:00"
-  },
-  {
-   "score": 57,
-   "fit": 34,
-   "title": "Senior Product Manager, Commerce",
-   "company": "twitch",
-   "location": "Irvine, CA",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$151k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/twitch/jobs/8843933002",
-   "source": "Greenhouse",
-   "matched": [
-    "content",
-    "cross-functional",
-    "roadmap",
-    "stakeholder"
-   ],
-   "gaps": [
-    "sql",
-    "community",
-    "mobile"
-   ],
-   "posted": "2026-09-25T11:30:43-04:00"
   },
   {
    "score": 56,
@@ -1535,7 +1618,7 @@
     "social media",
     "community"
    ],
-   "posted": "2026-12-01T02:45:15-05:00"
+   "posted": "2026-12-03T01:39:06-05:00"
   },
   {
    "score": 55,
@@ -1854,6 +1937,28 @@
     "cpi"
    ],
    "posted": "2026-11-23T22:48:24-05:00"
+  },
+  {
+   "score": 50,
+   "fit": 34,
+   "title": "Manager, Narrative Writing - League of Legends",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8187620?gh_jid=8187620",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "creative",
+    "release",
+    "stakeholder"
+   ],
+   "gaps": [],
+   "posted": "2026-12-02T16:32:48-05:00"
   },
   {
    "score": 49,
