@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T16:18:36+00:00",
- "count": 81,
+ "updated": "2026-12-04T21:48:37+00:00",
+ "count": 83,
  "jobs": [
   {
    "score": 88,
@@ -30,6 +30,33 @@
     "community"
    ],
    "posted": "2026-12-01T02:37:54-05:00"
+  },
+  {
+   "score": 85,
+   "fit": 83,
+   "title": "Marketing Manager, Marathon (Contract)",
+   "company": "bungie",
+   "location": "United States, Remote",
+   "mode": "Remote",
+   "org": "Studio/Publisher",
+   "type": "Contract",
+   "salary": "$108k (converted from hourly)",
+   "salary_tag": "Near floor",
+   "url": "https://job-boards.greenhouse.io/bungie/jobs/6276433004",
+   "source": "Greenhouse",
+   "matched": [
+    "creative",
+    "marketing",
+    "publishing",
+    "risk",
+    "stakeholder",
+    "video"
+   ],
+   "gaps": [
+    "asana",
+    "social media"
+   ],
+   "posted": "2026-12-04T12:54:14-05:00"
   },
   {
    "score": 78,
@@ -118,6 +145,32 @@
    "posted": "2026-11-23T22:48:24-05:00"
   },
   {
+   "score": 74,
+   "fit": 83,
+   "title": "Principal Game Producer - League of Legends, Game Modes",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8368336?gh_jid=8368336",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "creative",
+    "cross-functional",
+    "launch",
+    "milestone",
+    "pipeline",
+    "production",
+    "publishing"
+   ],
+   "gaps": [],
+   "posted": "2026-12-03T12:40:33-05:00"
+  },
+  {
    "score": 73,
    "fit": 66,
    "title": "Director, Head of Product Marketing",
@@ -169,7 +222,7 @@
    "gaps": [
     "console"
    ],
-   "posted": "2026-12-02T14:23:01-05:00"
+   "posted": "2026-12-03T16:37:43-05:00"
   },
   {
    "score": 72,
@@ -476,62 +529,6 @@
     "community"
    ],
    "posted": "2026-12-01T02:35:55-05:00"
-  },
-  {
-   "score": 69,
-   "fit": 38,
-   "title": "Director of Operations, Slate Development",
-   "company": "scopely",
-   "location": "US - Culver City, California, United States; US - United States",
-   "mode": "Hybrid",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$139k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5412693008?gh_jid=5412693008",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "launch",
-    "marketing",
-    "production",
-    "publishing",
-    "video"
-   ],
-   "gaps": [
-    "budget",
-    "console",
-    "mobile"
-   ],
-   "posted": "2026-10-30T09:50:39-04:00"
-  },
-  {
-   "score": 69,
-   "fit": 38,
-   "title": "Director, Product_MONOPOLY GO!",
-   "company": "scopely",
-   "location": "US - United States",
-   "mode": "Remote",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$186k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5426442008?gh_jid=5426442008",
-   "source": "Greenhouse",
-   "matched": [
-    "content",
-    "cross-functional",
-    "launch",
-    "publishing",
-    "roadmap",
-    "video"
-   ],
-   "gaps": [
-    "community",
-    "console",
-    "mobile"
-   ],
-   "posted": "2026-10-30T09:51:30-04:00"
   },
   {
    "score": 69,
@@ -894,36 +891,6 @@
    "posted": "2026-11-12T12:55:21-05:00"
   },
   {
-   "score": 65,
-   "fit": 43,
-   "title": "QA Manager, Live Operations",
-   "company": "scopely",
-   "location": "US - Culver City, California, United States; US - United States",
-   "mode": "Hybrid",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$99k",
-   "salary_tag": "Near floor",
-   "url": "https://job-boards.greenhouse.io/scopely/jobs/5411533008?gh_jid=5411533008",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "localization",
-    "marketing",
-    "publishing",
-    "release",
-    "risk",
-    "stakeholder",
-    "video"
-   ],
-   "gaps": [
-    "community",
-    "console",
-    "mobile"
-   ],
-   "posted": "2026-10-30T09:49:52-04:00"
-  },
-  {
    "score": 64,
    "fit": 29,
    "title": "Technical Sourcer",
@@ -1154,6 +1121,32 @@
   {
    "score": 59,
    "fit": 38,
+   "title": "Product Manager, Account Access & Controls",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$184k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8350310?gh_jid=8350310",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "cross-functional",
+    "launch",
+    "milestone",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-03T12:20:12-05:00"
+  },
+  {
+   "score": 59,
+   "fit": 38,
    "title": "Senior Product Support Manager, Communication Safety",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1282,7 +1275,7 @@
     "community",
     "pr"
    ],
-   "posted": "2026-12-02T14:23:07-05:00"
+   "posted": "2026-12-03T16:40:32-05:00"
   },
   {
    "score": 57,
@@ -1696,6 +1689,34 @@
   {
    "score": 54,
    "fit": 43,
+   "title": "Principal Communications Strategist",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8415158?gh_jid=8415158",
+   "source": "Greenhouse",
+   "matched": [
+    "campaign",
+    "content",
+    "creative",
+    "cross-functional",
+    "influencer",
+    "live-service",
+    "publishing",
+    "stakeholder"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-04T12:18:33-05:00"
+  },
+  {
+   "score": 54,
+   "fit": 43,
    "title": "Senior Technical Product Manager - Publishing Platform, Organized Play",
    "company": "riotgames",
    "location": "Los Angeles, USA; Mercer Island, USA",
@@ -1720,27 +1741,6 @@
     "community"
    ],
    "posted": "2026-11-23T22:48:24-05:00"
-  },
-  {
-   "score": 54,
-   "fit": 27,
-   "title": "Senior Director, Tools & Automation, Creator Relations",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$299k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/8359458?gh_jid=8359458",
-   "source": "Greenhouse",
-   "matched": [
-    "roadmap"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-01T02:35:10-05:00"
   },
   {
    "score": 54,
@@ -1866,6 +1866,31 @@
   {
    "score": 53,
    "fit": 26,
+   "title": "Senior Product Manager, Wallets",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$229k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8439436?gh_jid=8439436",
+   "source": "Greenhouse",
+   "matched": [
+    "cross-functional",
+    "launch",
+    "risk",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-04T14:29:35-05:00"
+  },
+  {
+   "score": 53,
+   "fit": 26,
    "title": "Senior Product Support Manager, Support Operations",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1913,6 +1938,29 @@
     "sql"
    ],
    "posted": "2026-11-23T22:48:24-05:00"
+  },
+  {
+   "score": 51,
+   "fit": 36,
+   "title": "Principal Business Strategist - Central Technology, Anti-Cheat",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8440473?gh_jid=8440473",
+   "source": "Greenhouse",
+   "matched": [
+    "campaign",
+    "cross-functional",
+    "live service",
+    "risk",
+    "stakeholder"
+   ],
+   "gaps": [],
+   "posted": "2026-12-03T19:43:54-05:00"
   },
   {
    "score": 50,
@@ -2009,7 +2057,7 @@
   {
    "score": 49,
    "fit": 32,
-   "title": "Senior Asset & Portfolio Manager ",
+   "title": "Senior Real Estate Portfolio Manager",
    "company": "riotgames",
    "location": "Los Angeles, USA",
    "mode": "On-site",
@@ -2028,7 +2076,7 @@
     "tableau",
     "budget"
    ],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-03T16:49:38-05:00"
   },
   {
    "score": 49,
