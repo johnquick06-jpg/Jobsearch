@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T21:48:37+00:00",
- "count": 83,
+ "updated": "2026-12-05T21:42:34+00:00",
+ "count": 82,
  "jobs": [
   {
    "score": 88,
@@ -1712,35 +1712,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-12-04T12:18:33-05:00"
-  },
-  {
-   "score": 54,
-   "fit": 43,
-   "title": "Senior Technical Product Manager - Publishing Platform, Organized Play",
-   "company": "riotgames",
-   "location": "Los Angeles, USA; Mercer Island, USA",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "Unlisted",
-   "salary_tag": "Unlisted",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8120734?gh_jid=8120734",
-   "source": "Greenhouse",
-   "matched": [
-    "creative",
-    "cross-functional",
-    "live service",
-    "milestone",
-    "publishing",
-    "release",
-    "roadmap",
-    "stakeholder"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-04T17:21:07-05:00"
   },
   {
    "score": 54,
