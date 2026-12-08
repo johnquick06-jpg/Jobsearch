@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T21:37:15+00:00",
- "count": 82,
+ "updated": "2026-12-08T03:20:26+00:00",
+ "count": 80,
  "jobs": [
   {
    "score": 88,
@@ -892,31 +892,6 @@
   },
   {
    "score": 64,
-   "fit": 29,
-   "title": "Technical Sourcer",
-   "company": "discord",
-   "location": "San Francisco Bay Area or Remote (U.S.)",
-   "mode": "Remote",
-   "org": "Studio/Publisher",
-   "type": "Contract",
-   "salary": "$132k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8822683002",
-   "source": "Greenhouse",
-   "matched": [
-    "campaign",
-    "creative",
-    "pipeline",
-    "stakeholder",
-    "video"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-11-30T19:00:08-05:00"
-  },
-  {
-   "score": 64,
    "fit": 63,
    "title": "Live Broadcast Producer II",
    "company": "riotgames",
@@ -1067,34 +1042,6 @@
   {
    "score": 59,
    "fit": 38,
-   "title": "Director, Product Management, Consumer Frontend",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$383k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/7913665?gh_jid=7913665",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "launch",
-    "marketing",
-    "milestone",
-    "roadmap",
-    "stakeholder"
-   ],
-   "gaps": [
-    "community",
-    "console",
-    "mobile"
-   ],
-   "posted": "2026-12-01T02:44:27-05:00"
-  },
-  {
-   "score": 59,
-   "fit": 38,
    "title": "Manager, Product Support Operations",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1219,7 +1166,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-12-01T02:37:37-05:00"
+   "posted": "2026-12-07T15:42:59-05:00"
   },
   {
    "score": 58,
@@ -1717,6 +1664,27 @@
   {
    "score": 54,
    "fit": 27,
+   "title": "Director, Tools & Automation, Creator Relations",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$263k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8359458?gh_jid=8359458",
+   "source": "Greenhouse",
+   "matched": [
+    "roadmap"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-07T12:52:03-05:00"
+  },
+  {
+   "score": 54,
+   "fit": 27,
    "title": "User Researcher",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1834,31 +1802,6 @@
     "community"
    ],
    "posted": "2026-12-01T02:40:13-05:00"
-  },
-  {
-   "score": 53,
-   "fit": 26,
-   "title": "Senior Product Manager, Wallets",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$229k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/8439436?gh_jid=8439436",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "launch",
-    "risk",
-    "roadmap",
-    "stakeholder"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-04T14:29:35-05:00"
   },
   {
    "score": 53,
