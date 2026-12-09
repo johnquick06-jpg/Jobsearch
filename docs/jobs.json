@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08T03:20:26+00:00",
- "count": 80,
+ "updated": "2026-12-09T00:32:07+00:00",
+ "count": 81,
  "jobs": [
   {
    "score": 88,
@@ -30,33 +30,6 @@
     "community"
    ],
    "posted": "2026-12-01T02:37:54-05:00"
-  },
-  {
-   "score": 85,
-   "fit": 83,
-   "title": "Marketing Manager, Marathon (Contract)",
-   "company": "bungie",
-   "location": "United States, Remote",
-   "mode": "Remote",
-   "org": "Studio/Publisher",
-   "type": "Contract",
-   "salary": "$108k (converted from hourly)",
-   "salary_tag": "Near floor",
-   "url": "https://job-boards.greenhouse.io/bungie/jobs/6276433004",
-   "source": "Greenhouse",
-   "matched": [
-    "creative",
-    "marketing",
-    "publishing",
-    "risk",
-    "stakeholder",
-    "video"
-   ],
-   "gaps": [
-    "asana",
-    "social media"
-   ],
-   "posted": "2026-12-04T12:54:14-05:00"
   },
   {
    "score": 78,
@@ -169,6 +142,38 @@
    ],
    "gaps": [],
    "posted": "2026-12-03T12:40:33-05:00"
+  },
+  {
+   "score": 74,
+   "fit": 67,
+   "title": "Corporate Brand & Communications Director",
+   "company": "scopely",
+   "location": "US - Culver City, California, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$180k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5500865008?gh_jid=5500865008",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "creative",
+    "influencer",
+    "marketing",
+    "production",
+    "publishing",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "adjust",
+    "pr",
+    "copywriting",
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-08T11:46:11-05:00"
   },
   {
    "score": 73,
@@ -762,7 +767,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T19:00:08-05:00"
+   "posted": "2026-12-08T14:53:31-05:00"
   },
   {
    "score": 67,
@@ -891,6 +896,35 @@
    "posted": "2026-11-12T12:55:21-05:00"
   },
   {
+   "score": 65,
+   "fit": 43,
+   "title": "Social Media Manager, Bungie (Contract)",
+   "company": "bungie",
+   "location": "United States, Remote",
+   "mode": "Remote",
+   "org": "Studio/Publisher",
+   "type": "Contract",
+   "salary": "$100k (converted from hourly)",
+   "salary_tag": "Near floor",
+   "url": "https://job-boards.greenhouse.io/bungie/jobs/6280121004",
+   "source": "Greenhouse",
+   "matched": [
+    "campaign",
+    "content",
+    "creative",
+    "cross-functional",
+    "localization",
+    "marketing",
+    "stakeholder",
+    "video"
+   ],
+   "gaps": [
+    "social media",
+    "community"
+   ],
+   "posted": "2026-12-08T13:00:42-05:00"
+  },
+  {
    "score": 64,
    "fit": 63,
    "title": "Live Broadcast Producer II",
@@ -1011,7 +1045,7 @@
     "budget",
     "community"
    ],
-   "posted": "2026-11-30T19:00:08-05:00"
+   "posted": "2026-12-08T14:53:31-05:00"
   },
   {
    "score": 60,
@@ -1296,7 +1330,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-30T19:00:08-05:00"
+   "posted": "2026-12-08T14:53:31-05:00"
   },
   {
    "score": 56,
@@ -1631,7 +1665,7 @@
     "community",
     "mobile"
    ],
-   "posted": "2026-11-30T19:00:08-05:00"
+   "posted": "2026-12-08T14:53:31-05:00"
   },
   {
    "score": 54,
