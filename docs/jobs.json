@@ -1,7 +1,39 @@
 {
- "updated": "2026-12-09T00:32:07+00:00",
- "count": 81,
+ "updated": "2026-12-10T04:53:18+00:00",
+ "count": 85,
  "jobs": [
+  {
+   "score": 88,
+   "fit": 75,
+   "title": "Senior Content Manager, Bungie (Contract)",
+   "company": "bungie",
+   "location": "United States, Remote",
+   "mode": "Remote",
+   "org": "Studio/Publisher",
+   "type": "Contract",
+   "salary": "$144k (converted from hourly)",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/bungie/jobs/6284200004",
+   "source": "Greenhouse",
+   "matched": [
+    "adobe",
+    "campaign",
+    "content",
+    "creative",
+    "jira",
+    "live service",
+    "localization",
+    "marketing"
+   ],
+   "gaps": [
+    "asana",
+    "figma",
+    "crm",
+    "seo",
+    "copywriting"
+   ],
+   "posted": "2026-12-09T11:22:08-05:00"
+  },
   {
    "score": 88,
    "fit": 96,
@@ -115,7 +147,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-08T20:16:25-05:00"
   },
   {
    "score": 74,
@@ -173,7 +205,7 @@
     "console",
     "mobile"
    ],
-   "posted": "2026-12-08T11:46:11-05:00"
+   "posted": "2026-12-09T16:26:18-05:00"
   },
   {
    "score": 73,
@@ -534,6 +566,60 @@
     "community"
    ],
    "posted": "2026-12-01T02:35:55-05:00"
+  },
+  {
+   "score": 69,
+   "fit": 38,
+   "title": "Principal Technical Program Manager",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "Hybrid",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$283k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8440676?gh_jid=8440676",
+   "source": "Greenhouse",
+   "matched": [
+    "cross-functional",
+    "milestone",
+    "production",
+    "risk",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-09T15:16:49-05:00"
+  },
+  {
+   "score": 69,
+   "fit": 38,
+   "title": "Senior Director, Sr. Counsel, Product & Privacy",
+   "company": "scopely",
+   "location": "US - Culver City, California, United States; US - San Francisco, California, United States",
+   "mode": "Hybrid",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$225k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5505996008?gh_jid=5505996008",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "cross-functional",
+    "marketing",
+    "risk",
+    "user acquisition",
+    "video"
+   ],
+   "gaps": [
+    "social media",
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-09T20:19:29-05:00"
   },
   {
    "score": 69,
@@ -1124,6 +1210,32 @@
     "community"
    ],
    "posted": "2026-12-03T12:20:12-05:00"
+  },
+  {
+   "score": 59,
+   "fit": 38,
+   "title": "Senior Product Manager, Fraud",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$229k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8439436?gh_jid=8439436",
+   "source": "Greenhouse",
+   "matched": [
+    "creative",
+    "cross-functional",
+    "release",
+    "risk",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-09T13:49:29-05:00"
   },
   {
    "score": 59,
@@ -1810,7 +1922,7 @@
     "crm",
     "community"
    ],
-   "posted": "2026-12-01T02:34:10-05:00"
+   "posted": "2026-12-09T20:09:47-05:00"
   },
   {
    "score": 53,
@@ -1886,7 +1998,7 @@
    "gaps": [
     "sql"
    ],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-09T13:45:58-05:00"
   },
   {
    "score": 51,
