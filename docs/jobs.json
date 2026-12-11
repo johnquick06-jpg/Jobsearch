@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T04:53:18+00:00",
- "count": 85,
+ "updated": "2026-12-11T06:57:02+00:00",
+ "count": 84,
  "jobs": [
   {
    "score": 88,
@@ -674,31 +674,6 @@
   {
    "score": 68,
    "fit": 36,
-   "title": "Director, Law Enforcement & Critical Harms Operations ",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "Hybrid",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$262k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/8257838?gh_jid=8257838",
-   "source": "Greenhouse",
-   "matched": [
-    "content",
-    "cross-functional",
-    "launch",
-    "risk",
-    "stakeholder"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-01T02:37:56-05:00"
-  },
-  {
-   "score": 68,
-   "fit": 36,
    "title": "Director of Product - Ads Performance",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1134,30 +1109,32 @@
    "posted": "2026-12-08T14:53:31-05:00"
   },
   {
-   "score": 60,
-   "fit": 55,
-   "title": "Senior Technical Program Manager - Publishing Platform",
-   "company": "riotgames",
-   "location": "Los Angeles, USA",
+   "score": 59,
+   "fit": 38,
+   "title": "Director, Product Management, Consumer Frontend",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
    "mode": "On-site",
    "org": "Studio/Publisher",
    "type": "Full-time",
-   "salary": "Unlisted",
-   "salary_tag": "Unlisted",
-   "url": "https://www.riotgames.com/en/work-with-us/job/7723704?gh_jid=7723704",
+   "salary": "$383k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/7913665?gh_jid=7913665",
    "source": "Greenhouse",
    "matched": [
-    "agile",
-    "creative",
     "cross-functional",
-    "jira",
     "launch",
-    "live service",
+    "marketing",
     "milestone",
-    "publishing"
+    "roadmap",
+    "stakeholder"
    ],
-   "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "gaps": [
+    "community",
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-10T19:44:25-05:00"
   },
   {
    "score": 59,
@@ -1605,7 +1582,7 @@
     "roadmap"
    ],
    "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-10T18:45:55-05:00"
   },
   {
    "score": 55,
