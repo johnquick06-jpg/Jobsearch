@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T11:10:16+00:00",
- "count": 83,
+ "updated": "2026-12-16T06:53:20+00:00",
+ "count": 85,
  "jobs": [
   {
    "score": 88,
@@ -32,7 +32,7 @@
     "seo",
     "copywriting"
    ],
-   "posted": "2026-12-09T11:22:08-05:00"
+   "posted": "2026-12-15T13:30:10-05:00"
   },
   {
    "score": 88,
@@ -313,7 +313,7 @@
     "roadmap"
    ],
    "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-15T18:31:43-05:00"
   },
   {
    "score": 72,
@@ -987,7 +987,7 @@
     "social media",
     "community"
    ],
-   "posted": "2026-12-08T13:00:42-05:00"
+   "posted": "2026-12-15T13:30:10-05:00"
   },
   {
    "score": 64,
@@ -1056,7 +1056,7 @@
     "roadmap"
    ],
    "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-15T18:31:12-05:00"
   },
   {
    "score": 61,
@@ -1279,7 +1279,7 @@
    "mode": "On-site",
    "org": "Studio/Publisher",
    "type": "Full-time",
-   "salary": "$226k",
+   "salary": "$231k",
    "salary_tag": "\u2265 $110k",
    "url": "https://careers.roblox.com/jobs/8265761?gh_jid=8265761",
    "source": "Greenhouse",
@@ -1293,7 +1293,36 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-12-07T15:42:59-05:00"
+   "posted": "2026-12-15T14:02:55-05:00"
+  },
+  {
+   "score": 58,
+   "fit": 36,
+   "title": "Senior Analytics Manager",
+   "company": "scopely",
+   "location": "US - Culver City, California, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$166k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5511720008?gh_jid=5511720008",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "creative",
+    "marketing",
+    "stakeholder",
+    "video"
+   ],
+   "gaps": [
+    "tableau",
+    "looker",
+    "sql",
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-15T15:14:26-05:00"
   },
   {
    "score": 58,
@@ -1700,6 +1729,30 @@
   {
    "score": 55,
    "fit": 29,
+   "title": "Principal Product Advocate",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$226k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8473612?gh_jid=8473612",
+   "source": "Greenhouse",
+   "matched": [
+    "creative",
+    "user acquisition"
+   ],
+   "gaps": [
+    "sql",
+    "community",
+    "mobile"
+   ],
+   "posted": "2026-12-15T16:51:24-05:00"
+  },
+  {
+   "score": 55,
+   "fit": 29,
    "title": "Senior Data Analyst, Moderation Operations",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1753,7 +1806,7 @@
    "mode": "On-site",
    "org": "Studio/Publisher",
    "type": "Full-time",
-   "salary": "$399k",
+   "salary": "$467k",
    "salary_tag": "\u2265 $110k",
    "url": "https://careers.roblox.com/jobs/8046794?gh_jid=8046794",
    "source": "Greenhouse",
@@ -1764,7 +1817,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-12-01T02:44:20-05:00"
+   "posted": "2026-12-15T12:21:18-05:00"
   },
   {
    "score": 54,
@@ -1853,7 +1906,7 @@
    "mode": "On-site",
    "org": "Studio/Publisher",
    "type": "Full-time",
-   "salary": "$172k",
+   "salary": "$175k",
    "salary_tag": "\u2265 $110k",
    "url": "https://careers.roblox.com/jobs/8317583?gh_jid=8317583",
    "source": "Greenhouse",
@@ -1867,7 +1920,7 @@
     "sql",
     "community"
    ],
-   "posted": "2026-12-01T02:35:28-05:00"
+   "posted": "2026-12-15T14:19:43-05:00"
   },
   {
    "score": 53,
@@ -1966,6 +2019,36 @@
    "posted": "2026-12-14T17:31:45-05:00"
   },
   {
+   "score": 52,
+   "fit": 38,
+   "title": "Senior Product Analyst - Tiki Solitaire Tripeaks",
+   "company": "scopely",
+   "location": "CA - Canada",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5511179008?gh_jid=5511179008",
+   "source": "Greenhouse",
+   "matched": [
+    "live service",
+    "publishing",
+    "risk",
+    "roadmap",
+    "stakeholder",
+    "video"
+   ],
+   "gaps": [
+    "looker",
+    "sql",
+    "community",
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-15T13:54:39-05:00"
+  },
+  {
    "score": 51,
    "fit": 36,
    "title": "Principal Business Strategist - Central Technology, Anti-Cheat",
@@ -2013,28 +2096,6 @@
    "posted": "2026-11-23T22:48:24-05:00"
   },
   {
-   "score": 50,
-   "fit": 34,
-   "title": "Manager, Narrative Writing - League of Legends",
-   "company": "riotgames",
-   "location": "Los Angeles, USA",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "Unlisted",
-   "salary_tag": "Unlisted",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8187620?gh_jid=8187620",
-   "source": "Greenhouse",
-   "matched": [
-    "content",
-    "creative",
-    "release",
-    "stakeholder"
-   ],
-   "gaps": [],
-   "posted": "2026-12-02T16:32:48-05:00"
-  },
-  {
    "score": 49,
    "fit": 32,
    "title": "Environment Concept Art Lead - League of Legends",
@@ -2078,7 +2139,7 @@
     "stakeholder"
    ],
    "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-15T18:15:48-05:00"
   },
   {
    "score": 49,
@@ -2147,7 +2208,7 @@
     "roadmap"
    ],
    "gaps": [],
-   "posted": "2026-11-23T22:48:24-05:00"
+   "posted": "2026-12-15T18:15:52-05:00"
   },
   {
    "score": 46,
