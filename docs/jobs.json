@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T22:02:01+00:00",
- "count": 83,
+ "updated": "2026-12-17T18:49:31+00:00",
+ "count": 80,
  "jobs": [
   {
    "score": 88,
@@ -621,31 +621,6 @@
   {
    "score": 68,
    "fit": 36,
-   "title": "Director of Product - Ads Performance",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "Hybrid",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$504k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/7528249?gh_jid=7528249",
-   "source": "Greenhouse",
-   "matched": [
-    "creative",
-    "cross-functional",
-    "launch",
-    "marketing",
-    "roadmap"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-14T17:16:41-05:00"
-  },
-  {
-   "score": 68,
-   "fit": 36,
    "title": "Corporate Finance Manager",
    "company": "scopely",
    "location": "US - Culver City, California, United States",
@@ -752,30 +727,6 @@
     "community"
    ],
    "posted": "2026-12-16T14:44:37-05:00"
-  },
-  {
-   "score": 67,
-   "fit": 34,
-   "title": "Threat Investigator Team Lead",
-   "company": "discord",
-   "location": "Remote (U.S.)",
-   "mode": "Remote",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$132k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8652914002",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "production",
-    "risk",
-    "video"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-08T14:53:31-05:00"
   },
   {
    "score": 67,
@@ -1265,7 +1216,7 @@
     "console",
     "mobile"
    ],
-   "posted": "2026-12-15T15:14:26-05:00"
+   "posted": "2026-12-16T19:22:52-05:00"
   },
   {
    "score": 58,
@@ -1533,32 +1484,6 @@
     "community"
    ],
    "posted": "2026-12-16T14:44:37-05:00"
-  },
-  {
-   "score": 55,
-   "fit": 45,
-   "title": "Associate Art Director - League Cosmetics",
-   "company": "riotgames",
-   "location": "Los Angeles, USA",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "Unlisted",
-   "salary_tag": "Unlisted",
-   "url": "https://www.riotgames.com/en/work-with-us/job/8214979?gh_jid=8214979",
-   "source": "Greenhouse",
-   "matched": [
-    "content",
-    "creative",
-    "live-service",
-    "marketing",
-    "pipeline",
-    "production",
-    "release",
-    "roadmap"
-   ],
-   "gaps": [],
-   "posted": "2026-12-10T18:45:55-05:00"
   },
   {
    "score": 55,
