@@ -1,39 +1,7 @@
 {
- "updated": "2026-12-17T18:49:31+00:00",
- "count": 80,
+ "updated": "2026-12-18T18:37:58+00:00",
+ "count": 81,
  "jobs": [
-  {
-   "score": 88,
-   "fit": 75,
-   "title": "Senior Content Manager, Bungie (Contract)",
-   "company": "bungie",
-   "location": "United States, Remote",
-   "mode": "Remote",
-   "org": "Studio/Publisher",
-   "type": "Contract",
-   "salary": "$144k (converted from hourly)",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/bungie/jobs/6284200004",
-   "source": "Greenhouse",
-   "matched": [
-    "adobe",
-    "campaign",
-    "content",
-    "creative",
-    "jira",
-    "live service",
-    "localization",
-    "marketing"
-   ],
-   "gaps": [
-    "asana",
-    "figma",
-    "crm",
-    "seo",
-    "copywriting"
-   ],
-   "posted": "2026-12-15T13:30:10-05:00"
-  },
   {
    "score": 88,
    "fit": 96,
@@ -62,34 +30,6 @@
     "community"
    ],
    "posted": "2026-12-14T17:05:11-05:00"
-  },
-  {
-   "score": 78,
-   "fit": 90,
-   "title": "Integrated Marketing Manager (Short Term) ",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Contract",
-   "salary": "Unlisted",
-   "salary_tag": "Unlisted",
-   "url": "https://careers.roblox.com/jobs/8209048?gh_jid=8209048",
-   "source": "Greenhouse",
-   "matched": [
-    "campaign",
-    "content",
-    "creative",
-    "influencer",
-    "launch",
-    "live service",
-    "marketing",
-    "production"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-10-19T16:40:23-04:00"
   },
   {
    "score": 75,
@@ -781,6 +721,30 @@
   },
   {
    "score": 66,
+   "fit": 32,
+   "title": "Principal Product Manager, Game Monetization",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "Hybrid",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$338k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8115877?gh_jid=8115877",
+   "source": "Greenhouse",
+   "matched": [
+    "cross-functional",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "ltv",
+    "community"
+   ],
+   "posted": "2026-12-18T12:48:09-05:00"
+  },
+  {
+   "score": 66,
    "fit": 51,
    "title": "Product Designer, Marketing Systems",
    "company": "roblox",
@@ -881,7 +845,7 @@
     "social media",
     "community"
    ],
-   "posted": "2026-12-15T13:30:10-05:00"
+   "posted": "2026-12-17T17:31:54-05:00"
   },
   {
    "score": 64,
@@ -908,6 +872,34 @@
    "posted": "2026-11-23T22:48:24-05:00"
   },
   {
+   "score": 63,
+   "fit": 40,
+   "title": "Sr. Manager, QA - Unpublished R&D Product",
+   "company": "riotgames",
+   "location": "Los Angeles, USA; Mercer Island, USA",
+   "mode": "Remote",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8484471?gh_jid=8484471",
+   "source": "Greenhouse",
+   "matched": [
+    "agile",
+    "launch",
+    "live-service",
+    "production",
+    "publishing",
+    "release",
+    "risk"
+   ],
+   "gaps": [
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-17T16:07:01-05:00"
+  },
+  {
    "score": 62,
    "fit": 59,
    "title": "Technical Producer II, Infrastructure - Central Technology",
@@ -927,7 +919,7 @@
     "roadmap"
    ],
    "gaps": [],
-   "posted": "2026-12-02T19:16:41-05:00"
+   "posted": "2026-12-18T05:35:13-05:00"
   },
   {
    "score": 61,
@@ -1327,29 +1319,6 @@
   },
   {
    "score": 56,
-   "fit": 32,
-   "title": "Manager, Sales - Tech & Telco",
-   "company": "discord",
-   "location": "San Francisco Bay Area, Los Angeles, New York",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$272k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://job-boards.greenhouse.io/discord/jobs/8935135002",
-   "source": "Greenhouse",
-   "matched": [
-    "cross-functional",
-    "marketing",
-    "video"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-08T14:53:31-05:00"
-  },
-  {
-   "score": 56,
    "fit": 47,
    "title": "Director, Game Product Management - League of Legends",
    "company": "riotgames",
@@ -1740,7 +1709,7 @@
     "stakeholder"
    ],
    "gaps": [],
-   "posted": "2026-12-16T10:19:36-05:00"
+   "posted": "2026-12-18T05:33:00-05:00"
   },
   {
    "score": 54,
@@ -1888,6 +1857,32 @@
    "posted": "2026-12-14T17:07:29-05:00"
   },
   {
+   "score": 53,
+   "fit": 26,
+   "title": "Senior Technical Program Manager: Privacy",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$231k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8348625?gh_jid=8348625",
+   "source": "Greenhouse",
+   "matched": [
+    "cross-functional",
+    "milestone",
+    "risk",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "sql",
+    "community"
+   ],
+   "posted": "2026-12-17T17:39:13-05:00"
+  },
+  {
    "score": 52,
    "fit": 38,
    "title": "Senior Product Analyst - Tiki Solitaire Tripeaks",
@@ -1963,6 +1958,30 @@
     "cpi"
    ],
    "posted": "2026-11-23T22:48:24-05:00"
+  },
+  {
+   "score": 50,
+   "fit": 34,
+   "title": "Senior Manager, Program Management - Global Event & Broadcast Production",
+   "company": "riotgames",
+   "location": "Los Angeles, USA",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "Unlisted",
+   "salary_tag": "Unlisted",
+   "url": "https://www.riotgames.com/en/work-with-us/job/8488312?gh_jid=8488312",
+   "source": "Greenhouse",
+   "matched": [
+    "airtable",
+    "production",
+    "roadmap",
+    "stakeholder"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-18T13:26:57-05:00"
   },
   {
    "score": 49,
