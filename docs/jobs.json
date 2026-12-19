@@ -1,7 +1,33 @@
 {
- "updated": "2026-12-18T18:37:58+00:00",
- "count": 81,
+ "updated": "2026-12-19T18:04:53+00:00",
+ "count": 82,
  "jobs": [
+  {
+   "score": 92,
+   "fit": 83,
+   "title": "Senior Trade Marketing Manager",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "Remote",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$203k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8469873?gh_jid=8469873",
+   "source": "Greenhouse",
+   "matched": [
+    "content",
+    "cross-functional",
+    "launch",
+    "marketing",
+    "pipeline",
+    "publishing"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-18T17:32:37-05:00"
+  },
   {
    "score": 88,
    "fit": 96,
@@ -454,32 +480,6 @@
   },
   {
    "score": 69,
-   "fit": 58,
-   "title": "Games Creative/Design Director",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$293k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/8304759?gh_jid=8304759",
-   "source": "Greenhouse",
-   "matched": [
-    "agile",
-    "creative",
-    "cross-functional",
-    "marketing",
-    "milestone",
-    "production"
-   ],
-   "gaps": [
-    "community"
-   ],
-   "posted": "2026-12-14T17:04:43-05:00"
-  },
-  {
-   "score": 69,
    "fit": 38,
    "title": "Principal Technical Program Manager",
    "company": "roblox",
@@ -557,6 +557,56 @@
     "community"
    ],
    "posted": "2026-12-16T14:44:37-05:00"
+  },
+  {
+   "score": 68,
+   "fit": 36,
+   "title": "Director of Product - Ads Performance",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "Hybrid",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$504k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/7528249?gh_jid=7528249",
+   "source": "Greenhouse",
+   "matched": [
+    "creative",
+    "cross-functional",
+    "launch",
+    "marketing",
+    "roadmap"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-18T17:16:47-05:00"
+  },
+  {
+   "score": 68,
+   "fit": 36,
+   "title": "Senior Sales Enablement Manager",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "Remote",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$203k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8469871?gh_jid=8469871",
+   "source": "Greenhouse",
+   "matched": [
+    "campaign",
+    "content",
+    "marketing",
+    "pipeline",
+    "production"
+   ],
+   "gaps": [
+    "community"
+   ],
+   "posted": "2026-12-18T17:32:57-05:00"
   },
   {
    "score": 68,
@@ -1134,7 +1184,7 @@
   {
    "score": 58,
    "fit": 36,
-   "title": "Principal Product Manager, Creation Platform",
+   "title": "Principal/Director Product Manager, Creation Platform",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
    "mode": "On-site",
@@ -1154,7 +1204,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-12-14T17:20:51-05:00"
+   "posted": "2026-12-18T16:44:37-05:00"
   },
   {
    "score": 58,
@@ -1566,30 +1616,6 @@
   {
    "score": 55,
    "fit": 29,
-   "title": "Principal Product Advocate",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$226k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/8473612?gh_jid=8473612",
-   "source": "Greenhouse",
-   "matched": [
-    "creative",
-    "user acquisition"
-   ],
-   "gaps": [
-    "sql",
-    "community",
-    "mobile"
-   ],
-   "posted": "2026-12-15T16:51:24-05:00"
-  },
-  {
-   "score": 55,
-   "fit": 29,
    "title": "Senior Data Analyst, Moderation Operations",
    "company": "roblox",
    "location": "San Mateo, CA, United States",
@@ -1741,6 +1767,33 @@
   },
   {
    "score": 54,
+   "fit": 28,
+   "title": "Account Manager, Toys ",
+   "company": "roblox",
+   "location": "San Mateo, CA, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$203k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://careers.roblox.com/jobs/8469893?gh_jid=8469893",
+   "source": "Greenhouse",
+   "matched": [
+    "campaign",
+    "creative",
+    "cross-functional",
+    "launch",
+    "marketing",
+    "milestone"
+   ],
+   "gaps": [
+    "budget",
+    "community"
+   ],
+   "posted": "2026-12-18T13:48:01-05:00"
+  },
+  {
+   "score": 54,
    "fit": 27,
    "title": "Director, Tools & Automation, Creator Relations",
    "company": "roblox",
@@ -1810,26 +1863,6 @@
     "community"
    ],
    "posted": "2026-12-14T17:33:54-05:00"
-  },
-  {
-   "score": 53,
-   "fit": 25,
-   "title": "Senior Director, Account Management, Creator Relations ",
-   "company": "roblox",
-   "location": "San Mateo, CA, United States",
-   "mode": "On-site",
-   "org": "Studio/Publisher",
-   "type": "Full-time",
-   "salary": "$305k",
-   "salary_tag": "\u2265 $110k",
-   "url": "https://careers.roblox.com/jobs/8384073?gh_jid=8384073",
-   "source": "Greenhouse",
-   "matched": [],
-   "gaps": [
-    "crm",
-    "community"
-   ],
-   "posted": "2026-12-14T17:03:08-05:00"
   },
   {
    "score": 53,
@@ -1981,7 +2014,7 @@
    "gaps": [
     "community"
    ],
-   "posted": "2026-12-18T13:26:57-05:00"
+   "posted": "2026-12-18T14:22:34-05:00"
   },
   {
    "score": 49,
