@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T18:04:53+00:00",
- "count": 82,
+ "updated": "2026-12-20T18:08:34+00:00",
+ "count": 83,
  "jobs": [
   {
    "score": 92,
@@ -895,7 +895,7 @@
     "social media",
     "community"
    ],
-   "posted": "2026-12-17T17:31:54-05:00"
+   "posted": "2026-12-19T18:17:25-05:00"
   },
   {
    "score": 64,
@@ -1047,6 +1047,34 @@
     "community"
    ],
    "posted": "2026-12-08T14:53:31-05:00"
+  },
+  {
+   "score": 60,
+   "fit": 40,
+   "title": "D2C Payments Lead",
+   "company": "scopely",
+   "location": "US - Culver City, California, United States; US - San Francisco, California, United States",
+   "mode": "On-site",
+   "org": "Studio/Publisher",
+   "type": "Full-time",
+   "salary": "$200k",
+   "salary_tag": "\u2265 $110k",
+   "url": "https://job-boards.greenhouse.io/scopely/jobs/5508820008?gh_jid=5508820008",
+   "source": "Greenhouse",
+   "matched": [
+    "launch",
+    "live-service",
+    "marketing",
+    "risk",
+    "roadmap",
+    "stakeholder",
+    "video"
+   ],
+   "gaps": [
+    "console",
+    "mobile"
+   ],
+   "posted": "2026-12-19T20:52:34-05:00"
   },
   {
    "score": 59,
